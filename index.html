@@ -1,534 +1,479 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tavonga Tawodzera — Software Engineer focused on software development, systems, and cybersecurity.">
+  <meta name="author" content="Tavonga Tawodzera">
 
   <title>Tavonga Tawodzera | Software Engineer</title>
 
-  <meta
-    name="description"
-    content="Tavonga Tawodzera — Software Engineer focused on scalable systems, cybersecurity, and modern web applications."
-  />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <meta
-    name="keywords"
-    content="Tavonga Tawodzera, Software Engineer, Computer Science, Cybersecurity, Web Developer, University of Kentucky"
-  />
-
-  <meta name="author" content="Tavonga Tawodzera" />
-  <meta name="robots" content="index, follow" />
-
-  <meta property="og:title" content="Tavonga Tawodzera | Software Engineer" />
-
-  <meta
-    property="og:description"
-    content="Computer Science and Political Science student building scalable systems and modern software solutions."
-  />
-
-  <meta property="og:url" content="https://tawodzera.dev" />
-  <meta property="og:type" content="website" />
-  <meta property="og:image" content="https://tawodzera.dev/profile.jpg" />
-
-  <link rel="stylesheet" href="style.css" />
-
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<header class="header">
+<header class="site-header">
+  <div class="container nav-wrap">
 
-  <div class="container header__inner">
+    <a class="wordmark" href="#top">TT<span>.</span></a>
 
-    <div class="brand">
-
-      <div class="brand__mark">TT</div>
-
-      <div>
-        <p class="brand__name">Tavonga Tawodzera</p>
-        <p class="brand__role">Software Engineer</p>
-      </div>
-
-    </div>
-
-    <nav class="nav">
+    <nav>
       <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
       <a href="#education">Education</a>
-      <a href="#certifications">Certifications</a>
       <a href="#contact">Contact</a>
     </nav>
 
-  </div>
+    <a class="nav-contact" href="mailto:tavongatawodzera6@gmail.com">
+      Get in touch ↗
+    </a>
 
+  </div>
 </header>
 
-<main>
+<main id="top">
 
-<section class="hero">
+  <!-- HERO -->
 
-  <div class="container hero__grid">
+  <section class="hero">
+    <div class="container hero-inner">
 
-    <div>
+      <p class="eyebrow">
+        <span class="status-dot"></span>
+        SOFTWARE ENGINEERING · TECHNOLOGY · SYSTEMS
+      </p>
 
-      <div class="pill">
-        Software Engineering • Cybersecurity • Systems
-      </div>
-
-      <h1 class="hero__title">
-        Software Engineer Building Scalable Systems,
-        Secure Infrastructure, and Modern Web Applications.
+      <h1>
+        Building useful technology.<br>
+        <span>Solving real problems.</span>
       </h1>
 
-      <p class="hero__subtitle">
-        Computer Science and Political Science student focused on
-        software engineering, cybersecurity, systems operations,
-        and real-world technology solutions.
-      </p>
+      <div class="hero-bottom">
 
-      <div class="hero__cta">
-
-        <a class="btn" href="resume.pdf" target="_blank">
-          View Resume
-        </a>
-
-        <a
-          class="btn btn--ghost"
-          href="https://github.com/TawodzeraT"
-          target="_blank"
-        >
-          GitHub
-        </a>
-
-        <a
-          class="btn btn--ghost"
-          href="https://linkedin.com/in/tavonga-tawodzera"
-          target="_blank"
-        >
-          LinkedIn
-        </a>
-
-      </div>
-
-      <div class="stats">
-
-        <div class="stat">
-          <p class="stat__k">Focus</p>
-          <p class="stat__v">Software & Systems Engineering</p>
-        </div>
-
-        <div class="stat">
-          <p class="stat__k">Experience</p>
-          <p class="stat__v">2+ Years Freelance Development</p>
-        </div>
-
-        <div class="stat">
-          <p class="stat__k">Location</p>
-          <p class="stat__v">Lexington, Kentucky</p>
-        </div>
-
-      </div>
-
-    </div>
-
-    <div class="hero-image">
-      <img
-        src="profile.jpg"
-        alt="Tavonga Tawodzera Portrait"
-      />
-    </div>
-
-  </div>
-
-</section>
-
-<section class="section">
-
-  <div class="container">
-
-    <div class="grid">
-
-      <div class="stat">
-        <p class="stat__k">Academic Excellence</p>
-        <p class="stat__v">3× Dean’s List + Presidential List</p>
-      </div>
-
-      <div class="stat">
-        <p class="stat__k">Professional Development</p>
-        <p class="stat__v">Google IT Support Certified</p>
-      </div>
-
-      <div class="stat">
-        <p class="stat__k">Leadership</p>
-        <p class="stat__v">Phi Theta Kappa Honor Society</p>
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-<section id="about" class="section">
-
-  <div class="container about">
-
-    <h2>About Me</h2>
-
-    <p>
-      I am a Computer Science and Political Science student
-      passionate about software engineering, cybersecurity,
-      and systems operations.
-    </p>
-
-    <p>
-      My work focuses on building efficient software systems,
-      improving workflows, and developing technology solutions
-      that create measurable real-world impact.
-    </p>
-
-    <p>
-      I combine technical development with analytical thinking,
-      leadership, and interdisciplinary problem-solving.
-    </p>
-
-  </div>
-
-</section>
-
-<section id="skills" class="section">
-
-  <div class="container">
-
-    <h2>Technical Skills</h2>
-
-    <div class="grid">
-
-      <div class="skillcard">
-
-        <h3>Programming</h3>
-
-        <ul>
-          <li>Python</li>
-          <li>JavaScript</li>
-          <li>C++</li>
-          <li>HTML & CSS</li>
-        </ul>
-
-      </div>
-
-      <div class="skillcard">
-
-        <h3>Development</h3>
-
-        <ul>
-          <li>Web Development</li>
-          <li>Responsive Design</li>
-          <li>Git & GitHub</li>
-          <li>Debugging</li>
-        </ul>
-
-      </div>
-
-      <div class="skillcard">
-
-        <h3>Professional</h3>
-
-        <ul>
-          <li>Systems Thinking</li>
-          <li>Problem Solving</li>
-          <li>Technical Tutoring</li>
-          <li>Leadership</li>
-        </ul>
-
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-<section id="projects" class="section">
-
-  <div class="container">
-
-    <h2>Projects</h2>
-
-    <div class="grid">
-
-      <div class="project">
-
-        <h3>Portfolio Website</h3>
-
-        <p>
-          Designed and developed a fully responsive portfolio website
-          focused on accessibility, modern UI/UX, performance,
-          and professional branding.
+        <p class="hero-copy">
+          I'm Tavonga Tawodzera, a computer science student
+          and technology professional interested in software
+          development, systems, and cybersecurity.
         </p>
 
-        <div class="tags">
-          <span class="tag">HTML</span>
-          <span class="tag">CSS</span>
-          <span class="tag">Responsive Design</span>
+        <div class="hero-actions">
+
+          <a class="button button-dark"
+             href="resume.pdf"
+             target="_blank">
+            View Résumé ↗
+          </a>
+
+          <a class="text-link"
+             href="https://github.com/TawodzeraT"
+             target="_blank">
+            GitHub ↗
+          </a>
+
+          <a class="text-link"
+             href="https://linkedin.com/in/tavonga-tawodzera"
+             target="_blank">
+            LinkedIn ↗
+          </a>
+
+        </div>
+      </div>
+
+      <div class="hero-meta">
+
+        <div>
+          <span class="meta-label">BASED IN</span>
+          <span>Lexington, Kentucky</span>
+        </div>
+
+        <div>
+          <span class="meta-label">PRIMARY FOCUS</span>
+          <span>Software & Systems</span>
+        </div>
+
+        <div>
+          <span class="meta-label">PORTFOLIO</span>
+          <span>Selected work & experience</span>
         </div>
 
       </div>
 
-      <div class="project">
+    </div>
+  </section>
 
-        <h3>Systems & Automation Projects</h3>
+  <!-- ABOUT -->
 
-        <p>
-          Built workflow systems and explored automation tools
-          focused on efficiency, organization, and operational improvements.
+  <section class="section" id="about">
+
+    <div class="container two-column">
+
+      <p class="section-index">01 / ABOUT</p>
+
+      <div class="section-content">
+
+        <h2>Technology with purpose.</h2>
+
+        <p class="lead">
+          I bring together technical development,
+          analytical thinking, and a practical approach
+          to problem-solving.
         </p>
 
-        <div class="tags">
-          <span class="tag">Systems</span>
-          <span class="tag">Automation</span>
-          <span class="tag">Operations</span>
-        </div>
-
-      </div>
-
-      <div class="project">
-
-        <h3>Freelance Web Development</h3>
-
         <p>
-          Designed websites for clients with emphasis on
-          usability, responsive design, and clean user interfaces.
+          My interests include building efficient software,
+          improving digital workflows, understanding secure
+          systems, and applying technology to practical challenges.
+          Alongside my technical work, I value communication,
+          collaboration, and continued learning.
         </p>
 
-        <div class="tags">
-          <span class="tag">Frontend</span>
-          <span class="tag">UI/UX</span>
-          <span class="tag">Client Work</span>
-        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+
+  <section class="section section-bordered" id="experience">
+
+    <div class="container two-column">
+
+      <p class="section-index">02 / EXPERIENCE</p>
+
+      <div class="section-content">
+
+        <h2>Professional experience</h2>
+
+        <article class="experience-item">
+
+          <div class="item-heading">
+            <h3>Freelance Web Developer</h3>
+            <span>Web Development</span>
+          </div>
+
+          <p>
+            Designed and developed responsive websites and
+            digital experiences for clients, with an emphasis
+            on usability, clear interfaces, and maintainable
+            front-end implementation.
+          </p>
+
+        </article>
+
+        <article class="experience-item">
+
+          <div class="item-heading">
+            <h3>IT Consultant</h3>
+            <span>Volunteer · Dreamers Survivors Support Network</span>
+          </div>
+
+          <p>
+            Contribute technology support and IT guidance
+            to a nonprofit organization supporting communities
+            in Zimbabwe.
+          </p>
+
+        </article>
+
+        <article class="experience-item">
+
+          <div class="item-heading">
+            <h3>Computer Science & ESL Tutor</h3>
+            <span>Education Support</span>
+          </div>
+
+          <p>
+            Support students with programming concepts,
+            computer science fundamentals, English language
+            learning, and problem-solving strategies.
+          </p>
+
+        </article>
 
       </div>
-
     </div>
+  </section>
 
-  </div>
+  <!-- PROJECTS -->
 
-</section>
+  <section class="section section-bordered" id="projects">
 
-<section id="experience" class="section">
+    <div class="container two-column">
 
-  <div class="container">
+      <p class="section-index">03 / SELECTED WORK</p>
 
-    <h2>Experience</h2>
+      <div class="section-content">
 
-    <div class="project">
+        <h2>Projects</h2>
 
-      <h3>Freelance Developer</h3>
+        <p class="section-note">
+          A selection of development and technology work.
+        </p>
 
-      <p class="muted">2+ Years Experience</p>
+        <article class="project-item">
 
-      <p>
-        Designed and developed responsive websites and digital solutions
-        for clients with emphasis on performance, usability,
-        and modern design principles.
-      </p>
+          <div class="project-number">01</div>
 
-    </div>
+          <div>
+            <h3>Personal Portfolio</h3>
 
-    <br>
+            <p>
+              Designed and developed a responsive professional
+              website to present technical work, experience,
+              and credentials.
+            </p>
 
-    <div class="project">
+            <div class="tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>Responsive Design</span>
+            </div>
 
-      <h3>Computer Science Tutor</h3>
-
-      <p>
-        Assisted students with programming concepts,
-        debugging, and computer science fundamentals.
-      </p>
-
-    </div>
-
-  </div>
-
-</section>
-
-<section id="education" class="section">
-
-  <div class="container">
-
-    <h2>Education</h2>
-
-    <div class="project">
-
-      <h3>Bluegrass Community & Technical College</h3>
-
-      <p>
-        Associate in Computer Science (Honors)
-      </p>
-
-    </div>
-
-    <br>
-
-    <div class="project">
-
-      <h3>University of Kentucky</h3>
-
-      <p>
-        Double Major: Computer Science & Political Science
-      </p>
-
-    </div>
-
-  </div>
-
-</section>
-
-<section id="certifications" class="section">
-
-  <div class="container">
-
-    <h2>Certifications & Honors</h2>
-
-    <div class="grid">
-
-      <div class="skillcard">
-
-        <h3>Professional Certificates</h3>
-
-        <ul>
-          <li>Google IT Support Professional Certificate</li>
-          <li>Technical Support Fundamentals</li>
-          <li>Bits and Bytes of Computer Networking</li>
-          <li>Operating Systems and You</li>
-          <li>System Administration & IT Infrastructure Services</li>
-          <li>IT Security Fundamentals</li>
-          <li>Programming in Python — Meta</li>
-          <li>Create Your E-Commerce Store — Shopify</li>
-          <li>Launch Your Online Business — SUNY</li>
-          <li>Chinese for Beginners — Peking University</li>
-          <li>Basic Life Support — American Heart Association</li>
-        </ul>
-
-      </div>
-
-      <div class="skillcard">
-
-        <h3>Academic Honors</h3>
-
-        <ul>
-          <li>Financial Markets — Yale University (Graduated with Honors)</li>
-          <li>Honors Program Graduate Achievement Recognition</li>
-          <li>Graduate Achievement Recognition</li>
-          <li>Phi Theta Kappa Honor Society</li>
-          <li>Phi Theta Kappa Achievement Certificate</li>
-          <li>3× Dean’s List</li>
-          <li>Presidential List</li>
-        </ul>
-
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-<section class="section">
-
-  <div class="container">
-
-    <h2>Work & Environment</h2>
-
-    <div class="gallery">
-
-      <img src="gallery1.jpg" alt="Workspace setup">
-      <img src="gallery2.jpg" alt="Professional environment">
-      <img src="gallery3.jpg" alt="Technology workspace">
-
-    </div>
-
-  </div>
-
-</section>
-
-<section id="contact" class="section">
-
-  <div class="container">
-
-    <h2>Contact</h2>
-
-    <div class="contact">
-
-      <div class="contact__box">
-
-        <h3>Get In Touch</h3>
-
-        <ul class="contact__list">
-          <li>Email: tavongatawodzera6@gmail.com</li>
-          <li>Location: Lexington, Kentucky</li>
-        </ul>
-
-      </div>
-
-      <div class="contact__box">
-
-        <h3>Professional Links</h3>
-
-        <ul class="contact__list">
-
-          <li>
-            <a
-              href="https://github.com/TawodzeraT"
-              target="_blank"
-            >
-              GitHub
+            <a class="project-link"
+               href="https://tawodzera.dev"
+               target="_blank">
+              View Website ↗
             </a>
-          </li>
+          </div>
 
-          <li>
-            <a
-              href="https://linkedin.com/in/tavonga-tawodzera"
-              target="_blank"
-            >
-              LinkedIn
-            </a>
-          </li>
+        </article>
 
-        </ul>
+        <article class="project-item">
+
+          <div class="project-number">02</div>
+
+          <div>
+            <h3>Freelance Web Development</h3>
+
+            <p>
+              Created client websites focused on accessible
+              layouts, clear navigation, and practical
+              user experiences.
+            </p>
+
+            <div class="tags">
+              <span>Frontend</span>
+              <span>UI Implementation</span>
+              <span>Client Work</span>
+            </div>
+          </div>
+
+        </article>
+
+        <article class="project-item">
+
+          <div class="project-number">03</div>
+
+          <div>
+            <h3>Systems & Automation</h3>
+
+            <p>
+              Explored workflow and automation approaches
+              aimed at improving organization, efficiency,
+              and day-to-day operations.
+            </p>
+
+            <div class="tags">
+              <span>Systems</span>
+              <span>Automation</span>
+              <span>Operations</span>
+            </div>
+          </div>
+
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+
+  <section class="section section-bordered" id="skills">
+
+    <div class="container two-column">
+
+      <p class="section-index">04 / CAPABILITIES</p>
+
+      <div class="section-content">
+
+        <h2>Technical skills</h2>
+
+        <div class="skills-grid">
+
+          <div>
+            <h3>Programming</h3>
+            <p>
+              Python<br>
+              JavaScript<br>
+              C++<br>
+              HTML & CSS
+            </p>
+          </div>
+
+          <div>
+            <h3>Development</h3>
+            <p>
+              Web Development<br>
+              Responsive Design<br>
+              Git & GitHub<br>
+              Debugging
+            </p>
+          </div>
+
+          <div>
+            <h3>Technical Practice</h3>
+            <p>
+              IT Support<br>
+              Systems Thinking<br>
+              Technical Tutoring<br>
+              Problem Solving
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+
+  <section class="section section-bordered" id="education">
+
+    <div class="container two-column">
+
+      <p class="section-index">05 / EDUCATION</p>
+
+      <div class="section-content">
+
+        <h2>Education</h2>
+
+        <article class="education-item">
+
+          <div>
+            <h3>Bluegrass Community & Technical College</h3>
+            <p>Associate-level studies in Computer Science · Honors</p>
+          </div>
+
+          <span>Kentucky</span>
+
+        </article>
+
+        <article class="education-item">
+
+          <div>
+            <h3>University of Kentucky</h3>
+            <p>Computer Science · Political Science</p>
+          </div>
+
+          <span>Lexington, KY</span>
+
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+
+  <section class="section section-bordered" id="credentials">
+
+    <div class="container two-column">
+
+      <p class="section-index">06 / CREDENTIALS</p>
+
+      <div class="section-content">
+
+        <h2>Certifications & recognition</h2>
+
+        <div class="credentials-grid">
+
+          <div>
+
+            <h3>Professional Certificates</h3>
+
+            <ul>
+              <li>Google IT Support Professional Certificate</li>
+              <li>Programming in Python — Meta</li>
+              <li>Cloud and Technical Training — AWS</li>
+              <li>C++ / Unreal Engine — University of Colorado</li>
+              <li>Basic Life Support — American Heart Association</li>
+              <li>Financial Markets — Yale University (with honors)</li>
+            </ul>
+
+          </div>
+
+          <div>
+
+            <h3>Academic Recognition</h3>
+
+            <ul>
+              <li>Honors Program Graduate Achievement Recognition</li>
+              <li>Phi Theta Kappa Honor Society</li>
+              <li>Dean's List Recognition</li>
+              <li>Presidential List Recognition</li>
+            </ul>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+
+  <section class="contact-section" id="contact">
+
+    <div class="container contact-inner">
+
+      <p class="section-index">07 / CONTACT</p>
+
+      <div>
+
+        <p class="eyebrow">HAVE A PROJECT OR OPPORTUNITY?</p>
+
+        <h2>Let's connect.</h2>
+
+        <a class="contact-email"
+           href="mailto:tavongatawodzera6@gmail.com">
+          tavongatawodzera6@gmail.com ↗
+        </a>
+
+      </div>
+
+      <div class="contact-links">
+
+        <a href="https://github.com/TawodzeraT" target="_blank">
+          GitHub ↗
+        </a>
+
+        <a href="https://linkedin.com/in/tavonga-tawodzera" target="_blank">
+          LinkedIn ↗
+        </a>
 
       </div>
 
     </div>
-
-  </div>
-
-</section>
+  </section>
 
 </main>
 
-<footer class="footer">
+<footer>
 
-  <div class="container footer__inner">
+  <div class="container footer-inner">
 
-    <p>
-      © 2026 Tavonga Tawodzera. All rights reserved.
-    </p>
+    <span>© 2026 Tavonga Tawodzera</span>
 
-    <div class="footer__links">
+    <span>Designed with clarity and purpose.</span>
 
-      <a href="https://github.com/TawodzeraT">
-        GitHub
-      </a>
-
-      <a href="https://linkedin.com/in/tavonga-tawodzera">
-        LinkedIn
-      </a>
-
-    </div>
+    <a href="#top">Back to top ↑</a>
 
   </div>
 
